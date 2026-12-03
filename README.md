@@ -1,7 +1,7 @@
 # PHP Typed Array
 
-[![CI](https://github.com/dmorenof/TypedArray/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/dmorenof/TypedArray/actions/workflows/ci.yml)
-[![Packagist](https://img.shields.io/packagist/v/typedarray/typedarray)](https://packagist.org/packages/typedarray/typedarray)
+[![CI](https://github.com/sdk-generator/typed-array/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/sdk-generator/typed-array/actions/workflows/ci.yml)
+[![Packagist](https://img.shields.io/packagist/v/sdk-generator/typed-array)](https://packagist.org/packages/sdk-generator/typed-array)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 
@@ -45,11 +45,11 @@ $ids->accepts('x');                           // false, never throws
 
 To install the library, execute the following code:
 
-    composer require typedarray/typedarray
+    composer require sdk-generator/typed-array
 
 ### Manual
 
-Download the library from https://github.com/dmorenof/TypedArray
+Download the library from https://github.com/sdk-generator/typed-array
 
 Include all the files from the "installation path/src"
 
@@ -206,7 +206,7 @@ Released under the [MIT License](LICENSE). Copyright (c) 2024-2026 David Moreno 
 
 Contributions and bug reports are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the branching workflow, compatibility expectations, and local checks.
 
-The stable Composer package is currently `typedarray/typedarray`. The `master` branch and Git version tags are used for stable releases; `develop` is used for ongoing development. Automated PHPUnit tests and continuous integration are configured on `develop`. A manual release workflow is staged on `develop`; production publication requires branch protections, a protected release environment and explicit approval.
+The stable Composer package is currently `sdk-generator/typed-array`. The `master` branch and Git version tags are used for stable releases; `develop` is used for ongoing development. Automated PHPUnit tests and continuous integration are configured on `develop`. A manual release workflow is staged on `develop`; production publication requires branch protections, a protected release environment and explicit approval.
 
 ## Tests and continuous integration
 

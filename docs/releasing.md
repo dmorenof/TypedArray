@@ -17,6 +17,6 @@ The workflow requests write access only in the final release job; checks use rea
 
 ## Package identity
 
-The package keeps the name `typedarray/typedarray`. A rename to `php-typed-array/php-typed-array` was considered and dropped: three projects depend on the existing name (`dmorenof/sdk-runtime`, `dmorenof/sdk-generator` output and `dmorenof/casafari-sdk`), and a `replace` mapping would add risk for no gain. If a rename is ever wanted, it needs a new Packagist registration, a stable release under the new name and verification with those consumers' test suites before the old package is marked abandoned. Never delete the old package or its tags.
+The package keeps the name `sdk-generator/typed-array`. A rename to `php-typed-array/php-typed-array` was considered and dropped: three projects depend on the existing name (`sdk-generator/sdk-runtime`, `sdk-generator/sdk-generator` output and `sdk-generator/casafari-sdk`), and a `replace` mapping would add risk for no gain. If a rename is ever wanted, it needs a new Packagist registration, a stable release under the new name and verification with those consumers' test suites before the old package is marked abandoned. Never delete the old package or its tags.
 
 Release numbers: additive changes are minor releases (`1.1.0` adds union types and the other additions in the changelog), so projects requiring `^1.0` receive them. Anything that breaks existing code needs a major release and a migration guide.

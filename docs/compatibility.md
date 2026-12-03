@@ -42,4 +42,4 @@ A stronger invariant for all native mutation paths would require a separate desi
 
 ## Backward compatibility
 
-Published Composer users currently depend on `typedarray/typedarray` (stable tag `1.0.2`). Breaking changes require a new major version and migration guide. Development commits must not silently change existing stable releases.
+Published Composer users currently depend on `sdk-generator/typed-array` (stable tag `1.0.2`). Breaking changes require a new major version and migration guide. Development commits must not silently change existing stable releases.

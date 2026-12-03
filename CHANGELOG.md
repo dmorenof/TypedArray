@@ -2,6 +2,11 @@
 
 All notable changes will be documented here. Version numbering follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] — 2026-12-03
+
+### Changed
+- **New package name: `sdk-generator/typed-array`.** The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization as `typed-array`. Install it with `composer require sdk-generator/typed-array`; the package declares `replace: typedarray/typedarray`, so code that required the old name keeps resolving. `typedarray/typedarray` is abandoned in favour of the new name. The namespace (`TypedArray\\`) and the code are unchanged.
+
 ## [1.3.1] — 2026-11-24
 
 ### Fixed
